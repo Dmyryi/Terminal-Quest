@@ -1,0 +1,12 @@
+name: Bug / Render Artifact
+description: Report an error, crash, or raycasting visual glitch
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      placeholder: "Walk right up to a wall at a 90-degree angle -> fisheye effect / division by zero."
+    validations:
+      required: true
