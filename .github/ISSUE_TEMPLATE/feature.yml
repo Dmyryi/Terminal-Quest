@@ -1,0 +1,20 @@
+name: New Feature / Mechanic
+description: Add a new system to Terminal Quest (raycasting, combat, quests)
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What & Why
+      placeholder: "Example: Add enemy sprites with a Z-buffer so they are properly occluded by walls."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Definition of Done
+      value: |
+        - [ ] Code written and formatted
+        - [ ] No memory leaks / UB
+        - [ ] Verified in terminal
